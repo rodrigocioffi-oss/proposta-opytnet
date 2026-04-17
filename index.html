@@ -1,0 +1,1459 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Proposta Comercial — Plataforma Opyt Net · Digitalbot</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+        --primary: #1a3d8f;
+        --primary-hover: #152f6e;
+        --secondary: #38a3a5;
+        --secondary-light: #e0f5f0;
+        --accent: #7cb342;
+        --accent-light: #f0f7e6;
+        --pink: #e91e63;
+        --pink-light: #fce4ec;
+        --danger: #dc2626;
+        --danger-light: #fef2f2;
+        --warn: #f59e0b;
+        --warn-light: #fffbeb;
+        --text: #1e293b;
+        --text-secondary: #475569;
+        --text-muted: #94a3b8;
+        --surface: #ffffff;
+        --surface-alt: #f8fafc;
+        --bg: #f1f5f9;
+        --bg-hover: #f8fafc;
+        --border: #e2e8f0;
+        --border-light: #f1f5f9;
+        --radius: 16px;
+        --radius-sm: 12px;
+        --shadow: 0 1px 3px rgba(0,0,0,0.04);
+        --shadow-md: 0 4px 12px rgba(0,0,0,0.06);
+        --shadow-lg: 0 8px 30px rgba(0,0,0,0.08);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+        font-family: 'Inter', -apple-system, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        font-size: 15px;
+        line-height: 1.7;
+        min-height: 100vh;
+        padding-bottom: 80px;
+    }
+
+    .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 40px 24px;
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+        text-align: center;
+        margin-bottom: 48px;
+    }
+
+    .header-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 18px;
+        background: var(--primary);
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        border-radius: 100px;
+        margin-bottom: 20px;
+    }
+
+    .header h1 {
+        font-size: 36px;
+        font-weight: 900;
+        color: var(--text);
+        line-height: 1.2;
+        margin-bottom: 12px;
+    }
+
+    .header h1 span { color: var(--primary); }
+
+    .header .lead {
+        font-size: 16px;
+        color: var(--text-secondary);
+        max-width: 640px;
+        margin: 0 auto 24px;
+        line-height: 1.7;
+    }
+
+    .trust-badges {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        flex-wrap: wrap;
+        margin-top: 16px;
+    }
+
+    .trust-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 6px 14px;
+        border-radius: 100px;
+        font-size: 12px;
+        font-weight: 700;
+        border: 1px solid;
+    }
+
+    .trust-badge.green { background: var(--accent-light); color: #4a7c1e; border-color: #c6e0a5; }
+    .trust-badge.blue { background: #eef0ff; color: var(--primary); border-color: #c7d4ff; }
+    .trust-badge.teal { background: var(--secondary-light); color: #2d7a7c; border-color: #a5d9d4; }
+
+    .meta-row {
+        display: flex;
+        justify-content: center;
+        gap: 32px;
+        margin-top: 28px;
+        padding-top: 24px;
+        border-top: 1px solid var(--border);
+        flex-wrap: wrap;
+    }
+
+    .meta-item { text-align: center; }
+
+    .meta-label {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: var(--text-muted);
+    }
+
+    .meta-val {
+        font-size: 15px;
+        font-weight: 700;
+        color: var(--text);
+        margin-top: 2px;
+    }
+
+    /* ===== SECTIONS ===== */
+    .section {
+        margin-bottom: 48px;
+    }
+
+    .section-label {
+        display: inline-flex;
+        padding: 4px 14px;
+        border-radius: 100px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+    }
+
+    .section-label.blue { background: #eef0ff; color: var(--primary); }
+    .section-label.teal { background: var(--secondary-light); color: #2d8a94; }
+    .section-label.green { background: var(--accent-light); color: #5c7a18; }
+    .section-label.orange { background: #fff7ed; color: #c2410c; }
+    .section-label.pink { background: var(--pink-light); color: var(--pink); }
+    .section-label.red { background: var(--danger-light); color: var(--danger); }
+
+    .section h2 {
+        font-size: 26px;
+        font-weight: 800;
+        color: var(--text);
+        margin-bottom: 8px;
+    }
+
+    .section .lead {
+        font-size: 15px;
+        color: var(--text-secondary);
+        line-height: 1.7;
+        margin-bottom: 24px;
+    }
+
+    /* ===== STEP INDICATOR ===== */
+    .step-indicator {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .step-num {
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        background: var(--primary);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 16px;
+        flex-shrink: 0;
+    }
+
+    .step-text {
+        font-size: 13px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        color: var(--text-muted);
+    }
+
+    /* ===== COMPARISON GRID ===== */
+    .vs-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin-bottom: 24px;
+    }
+
+    @media (max-width: 640px) { .vs-grid { grid-template-columns: 1fr; } }
+
+    .vs-card {
+        background: var(--surface);
+        border: 2px solid var(--border);
+        border-radius: var(--radius);
+        padding: 28px;
+        position: relative;
+        box-shadow: var(--shadow);
+    }
+
+    .vs-card.bad { border-color: #fca5a5; background: linear-gradient(180deg, #fef2f2, #fff); }
+    .vs-card.good { border-color: #86efac; background: linear-gradient(180deg, #f0fdf4, #fff); }
+
+    .vs-head {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 16px;
+    }
+
+    .vs-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 18px;
+        flex-shrink: 0;
+    }
+
+    .vs-icon.bad { background: #fee2e2; }
+    .vs-icon.good { background: #dcfce7; }
+
+    .vs-brand { font-weight: 800; font-size: 18px; color: var(--text); }
+
+    .vs-verdict {
+        margin-left: auto;
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.8px;
+        text-transform: uppercase;
+        padding: 4px 12px;
+        border-radius: 100px;
+    }
+
+    .vs-verdict.bad { background: #fee2e2; color: var(--danger); }
+    .vs-verdict.good { background: #dcfce7; color: #166534; }
+
+    .vs-stat {
+        font-weight: 900;
+        font-size: 32px;
+        line-height: 1;
+        margin-bottom: 4px;
+    }
+
+    .vs-stat.bad { color: var(--danger); }
+    .vs-stat.good { color: #16a34a; }
+
+    .vs-stat-label {
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-bottom: 16px;
+        line-height: 1.5;
+    }
+
+    .vs-list { display: flex; flex-direction: column; gap: 8px; }
+
+    .vs-item {
+        font-size: 14px;
+        color: var(--text-secondary);
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        line-height: 1.5;
+    }
+
+    .vs-item-icon { flex-shrink: 0; font-weight: 700; }
+    .vs-item-icon.bad { color: var(--danger); }
+    .vs-item-icon.good { color: #16a34a; }
+
+    .vs-source {
+        margin-top: 16px;
+        padding-top: 12px;
+        border-top: 1px dashed var(--border);
+        font-size: 11px;
+        color: var(--text-muted);
+        font-style: italic;
+    }
+
+    .vs-source a { color: var(--primary); text-decoration: none; }
+    .vs-source a:hover { text-decoration: underline; }
+
+    /* ===== CASES GRID ===== */
+    .cases-title {
+        font-size: 16px;
+        font-weight: 700;
+        color: var(--text);
+        margin-bottom: 12px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .cases-title::before {
+        content: '';
+        width: 4px;
+        height: 18px;
+        background: var(--primary);
+        border-radius: 2px;
+    }
+
+    .cases-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    @media (max-width: 700px) { .cases-grid { grid-template-columns: 1fr 1fr; } }
+
+    .case-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 20px;
+        text-align: center;
+        box-shadow: var(--shadow);
+    }
+
+    .case-brand {
+        font-weight: 700;
+        font-size: 13px;
+        color: var(--text);
+        padding-bottom: 10px;
+        margin-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .case-metric {
+        font-weight: 900;
+        font-size: 28px;
+        color: var(--primary);
+        line-height: 1;
+    }
+
+    .case-desc {
+        font-size: 11px;
+        color: var(--text-muted);
+        margin-top: 6px;
+        line-height: 1.4;
+    }
+
+    /* ===== RISK ALERT ===== */
+    .risk-alert {
+        display: flex;
+        gap: 14px;
+        padding: 20px 24px;
+        background: var(--warn-light);
+        border: 1px solid #fde68a;
+        border-radius: var(--radius-sm);
+        margin: 20px 0;
+    }
+
+    .risk-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 8px;
+        background: var(--warn);
+        color: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        font-size: 18px;
+        font-weight: 800;
+    }
+
+    .risk-title {
+        font-weight: 700;
+        font-size: 14px;
+        color: #92400e;
+        margin-bottom: 4px;
+    }
+
+    .risk-desc {
+        font-size: 14px;
+        color: #78350f;
+        line-height: 1.7;
+    }
+
+    /* ===== CALLOUTS ===== */
+    .callout {
+        border-radius: var(--radius-sm);
+        padding: 18px 22px;
+        margin: 20px 0;
+        font-size: 14px;
+        color: var(--text-secondary);
+        line-height: 1.7;
+    }
+
+    .callout strong { display: block; margin-bottom: 4px; }
+    .callout.blue { background: #eef0ff; border-left: 4px solid var(--primary); }
+    .callout.blue strong { color: var(--primary); }
+    .callout.teal { background: var(--secondary-light); border-left: 4px solid var(--secondary); }
+    .callout.teal strong { color: #2d8a94; }
+    .callout.green { background: var(--accent-light); border-left: 4px solid var(--accent); }
+    .callout.green strong { color: #5c7a18; }
+    .callout.orange { background: #fff7ed; border-left: 4px solid #f59e0b; }
+    .callout.orange strong { color: #c2410c; }
+
+    /* ===== SELECT CARDS ===== */
+    .select-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+        margin: 24px 0;
+    }
+
+    .select-grid.three { grid-template-columns: repeat(3, 1fr); }
+
+    @media (max-width: 768px) {
+        .select-grid, .select-grid.three { grid-template-columns: 1fr; }
+    }
+
+    .select-card {
+        background: var(--surface);
+        border: 2px solid var(--border);
+        border-radius: var(--radius);
+        padding: 28px;
+        cursor: pointer;
+        position: relative;
+        transition: all 0.2s ease;
+        box-shadow: var(--shadow);
+    }
+
+    .select-card:hover {
+        transform: translateY(-2px);
+        box-shadow: var(--shadow-lg);
+        border-color: var(--primary);
+    }
+
+    .select-card.selected {
+        border-color: var(--primary);
+        box-shadow: var(--shadow-lg), 0 0 0 3px rgba(26, 61, 143, 0.1);
+    }
+
+    .select-card.selected .check-indicator {
+        background: var(--primary);
+        border-color: var(--primary);
+    }
+
+    .select-card.selected .check-indicator::after {
+        content: '';
+        display: block;
+        width: 10px;
+        height: 6px;
+        border-left: 2px solid #fff;
+        border-bottom: 2px solid #fff;
+        transform: rotate(-45deg);
+        margin-top: -2px;
+    }
+
+    .check-indicator {
+        position: absolute;
+        top: 16px;
+        right: 16px;
+        width: 24px;
+        height: 24px;
+        border-radius: 50%;
+        border: 2px solid var(--border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+    }
+
+    .select-card .rec-badge {
+        position: absolute;
+        top: -13px;
+        left: 24px;
+        padding: 4px 14px;
+        background: var(--primary);
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        border-radius: 100px;
+    }
+
+    .select-card .opt-badge {
+        position: absolute;
+        top: -13px;
+        left: 24px;
+        padding: 4px 14px;
+        background: #94a3b8;
+        color: #fff;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        border-radius: 100px;
+    }
+
+    .select-card .icon-wrap {
+        width: 48px;
+        height: 48px;
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 22px;
+        margin-bottom: 16px;
+    }
+
+    .select-card h3 { font-size: 18px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+
+    .select-card .desc {
+        font-size: 14px;
+        color: var(--text-secondary);
+        margin-bottom: 20px;
+        line-height: 1.6;
+    }
+
+    .select-card .price-block {
+        background: var(--surface-alt);
+        border-radius: var(--radius-sm);
+        padding: 14px 16px;
+        margin-bottom: 16px;
+        transition: all 0.2s ease;
+    }
+
+    .select-card.selected .price-block { background: #eef0ff; }
+
+    .select-card .price-label {
+        font-size: 12px;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        color: var(--text-muted);
+        margin-bottom: 2px;
+    }
+
+    .select-card .price-val {
+        font-size: 26px;
+        font-weight: 800;
+        color: var(--primary);
+        line-height: 1.2;
+    }
+
+    .select-card .price-val small {
+        font-size: 14px;
+        color: var(--text-muted);
+        font-weight: 400;
+    }
+
+    .select-card .detail-row {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 5px 0;
+        font-size: 13px;
+        color: var(--text-secondary);
+    }
+
+    .select-card .detail-row .dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        flex-shrink: 0;
+    }
+
+    .select-card .detail-row .dot.g { background: var(--accent); }
+    .select-card .detail-row .dot.t { background: var(--secondary); }
+    .select-card .detail-row .dot.b { background: var(--primary); }
+
+    .core-card {
+        border-color: var(--primary) !important;
+        box-shadow: var(--shadow-lg), 0 0 0 3px rgba(26, 61, 143, 0.1) !important;
+        cursor: default !important;
+    }
+
+    .core-card:hover { transform: none !important; }
+
+    .core-card .check-indicator {
+        background: var(--primary) !important;
+        border-color: var(--primary) !important;
+    }
+
+    .core-card .check-indicator::after {
+        content: '' !important;
+        display: block !important;
+        width: 10px;
+        height: 6px;
+        border-left: 2px solid #fff;
+        border-bottom: 2px solid #fff;
+        transform: rotate(-45deg);
+        margin-top: -2px;
+    }
+
+    /* ===== PROGRESSIVE STEPS ===== */
+    div.section.step-hidden {
+        display: none;
+        opacity: 0;
+    }
+
+    div.section.step-revealing {
+        display: block;
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    div.section.step-visible {
+        display: block;
+        opacity: 1;
+        transform: translateY(0);
+        transition: opacity 0.5s ease, transform 0.5s ease;
+    }
+
+    .next-step-wrap {
+        text-align: center;
+        margin-top: 32px;
+        padding: 24px 0;
+    }
+
+    .next-step-hint {
+        font-size: 13px;
+        color: var(--text-muted);
+        margin-bottom: 12px;
+        font-weight: 500;
+    }
+
+    .next-step-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        padding: 16px 40px;
+        border: none;
+        border-radius: 14px;
+        background: var(--primary);
+        color: #fff;
+        font-size: 16px;
+        font-weight: 700;
+        font-family: inherit;
+        cursor: pointer;
+        transition: background 0.2s ease, transform 0.2s ease;
+        box-shadow: var(--shadow-md);
+    }
+
+    .next-step-btn:hover {
+        background: var(--primary-hover);
+        transform: translateY(-2px);
+    }
+
+    /* ===== TERMS ===== */
+    .terms-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin: 24px 0;
+    }
+
+    @media (max-width: 640px) { .terms-grid { grid-template-columns: 1fr; } }
+
+    .term-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+        text-align: center;
+        box-shadow: var(--shadow);
+    }
+
+    .term-card .ic { font-size: 28px; margin-bottom: 8px; }
+    .term-card .t-label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.8px; color: var(--text-muted); margin-bottom: 4px; }
+    .term-card .t-val { font-size: 24px; font-weight: 800; color: var(--primary); }
+    .term-card .t-note { font-size: 13px; color: var(--text-secondary); margin-top: 6px; line-height: 1.5; }
+
+    /* ===== CTA ===== */
+    .cta { text-align: center; padding: 48px 0; }
+    .cta h2 { font-size: 28px; font-weight: 800; color: var(--primary); margin-bottom: 8px; }
+    .cta .lead { font-size: 15px; color: var(--text-secondary); margin-bottom: 28px; }
+
+    .cta-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+
+    @media (max-width: 640px) { .cta-steps { grid-template-columns: 1fr 1fr; } }
+
+    .cta-step {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-sm);
+        padding: 22px 14px;
+        text-align: center;
+        box-shadow: var(--shadow);
+        transition: all 0.2s ease;
+    }
+
+    .cta-step:hover { box-shadow: var(--shadow-md); transform: translateY(-2px); }
+
+    .cta-step .n {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 30px;
+        height: 30px;
+        border-radius: 50%;
+        background: var(--primary);
+        color: #fff;
+        font-size: 14px;
+        font-weight: 700;
+        margin-bottom: 10px;
+    }
+
+    .cta-step .lbl { font-size: 14px; color: var(--text-secondary); font-weight: 500; line-height: 1.5; }
+
+    /* ===== FLOATING SUMMARY ===== */
+    .floating-summary {
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: var(--primary);
+        color: #fff;
+        box-shadow: 0 -4px 24px rgba(26, 61, 143, 0.3);
+        z-index: 1000;
+        transition: transform 0.3s ease;
+    }
+
+    .floating-summary.collapsed .floating-summary-body { display: none; }
+
+    .floating-summary-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 32px;
+        cursor: pointer;
+        user-select: none;
+        background: rgba(0,0,0,0.15);
+    }
+
+    .floating-summary-toggle:hover { background: rgba(0,0,0,0.2); }
+
+    .toggle-left {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+    }
+
+    .toggle-left .total-label { font-size: 14px; font-weight: 500; opacity: 0.8; }
+    .toggle-left .total-val { font-size: 22px; font-weight: 800; }
+
+    .toggle-arrow {
+        font-size: 18px;
+        transition: transform 0.3s ease;
+    }
+
+    .floating-summary.collapsed .toggle-arrow { transform: rotate(180deg); }
+
+    .floating-summary-body {
+        padding: 12px 32px 16px;
+        max-width: 960px;
+        margin: 0 auto;
+    }
+
+    .summary-items { display: flex; flex-direction: column; gap: 2px; }
+
+    .summary-line {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4px 0;
+        font-size: 13px;
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .summary-line:last-child { border-bottom: none; }
+    .summary-line .s-label { opacity: 0.75; }
+    .summary-line .s-val { font-weight: 700; font-size: 14px; }
+
+    .summary-group {
+        margin-bottom: 10px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .summary-group:last-of-type { border-bottom: none; }
+
+    .summary-group-header {
+        font-size: 10px;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.8px;
+        opacity: 0.55;
+        margin-bottom: 4px;
+    }
+
+    .summary-total-line {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 8px;
+        padding: 10px 0 4px;
+        border-top: 2px solid rgba(255,255,255,0.25);
+    }
+
+    .summary-total-line .s-label { font-size: 13px; font-weight: 600; opacity: 0.85; }
+    .summary-total-line .s-val { font-size: 18px; font-weight: 800; }
+
+    /* ===== ITEMS LIST ===== */
+    .items { list-style: none; margin-top: 10px; }
+
+    .items li {
+        font-size: 15px;
+        color: var(--text-secondary);
+        padding: 6px 0 6px 22px;
+        position: relative;
+    }
+
+    .items li::before {
+        content: '';
+        position: absolute;
+        left: 2px;
+        top: 12px;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--secondary);
+    }
+
+    .items li.done::before { background: var(--accent); }
+
+    .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: var(--radius);
+        padding: 24px;
+        box-shadow: var(--shadow);
+    }
+
+    .card h3 { font-size: 16px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+
+    /* ===== SEPARATOR / FOOTER ===== */
+    .sep { border: none; border-top: 1px solid var(--border); margin: 56px 0 0; }
+
+    .footer { text-align: center; padding: 28px 0 0; }
+    .footer p { font-size: 14px; color: var(--text-muted); }
+    .footer .small { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
+
+    /* ===== ANIMATION ===== */
+    @keyframes pulse-border {
+        0%, 100% { box-shadow: var(--shadow-lg), 0 0 0 3px rgba(26, 61, 143, 0.1); }
+        50% { box-shadow: var(--shadow-lg), 0 0 0 5px rgba(26, 61, 143, 0.15); }
+    }
+
+    .select-card.just-selected { animation: pulse-border 0.4s ease; }
+
+    /* ===== PASSWORD GATE ===== */
+    #password-gate {
+        position: fixed;
+        inset: 0;
+        z-index: 99999;
+        background: linear-gradient(135deg, #1a3d8f, #0f2560);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #password-gate.hidden { display: none; }
+
+    .gate-box {
+        background: #fff;
+        border-radius: 20px;
+        padding: 48px 40px;
+        text-align: center;
+        box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        max-width: 380px;
+        width: 90%;
+    }
+
+    .gate-box .gate-logo { margin-bottom: 24px; }
+    .gate-box .gate-logo img { height: 40px; }
+
+    .gate-box h2 {
+        font-size: 20px;
+        font-weight: 800;
+        color: var(--text);
+        margin-bottom: 8px;
+    }
+
+    .gate-box p {
+        font-size: 14px;
+        color: var(--text-secondary);
+        margin-bottom: 20px;
+    }
+
+    .gate-box input {
+        width: 100%;
+        padding: 12px 16px;
+        border: 2px solid var(--border);
+        border-radius: 10px;
+        font-size: 15px;
+        font-family: inherit;
+        margin-bottom: 12px;
+        outline: none;
+        transition: border-color 0.2s;
+    }
+
+    .gate-box input:focus { border-color: var(--primary); }
+
+    .gate-box button {
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 10px;
+        background: var(--primary);
+        color: #fff;
+        font-size: 15px;
+        font-weight: 700;
+        font-family: inherit;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+    .gate-box button:hover { background: var(--primary-hover); }
+
+    .gate-error {
+        color: var(--danger);
+        font-size: 13px;
+        margin-top: 8px;
+        display: none;
+    }
+</style>
+</head>
+<body>
+
+    <div class="container" id="mainContainer">
+
+        <!-- ===== HEADER ===== -->
+        <div class="header">
+            <div class="header-badge">&#128196; Proposta Comercial &bull; Confidencial &bull; 2026</div>
+            <h1>Plataforma de Gest&atilde;o de<br>Atendimento <span>Opyt Net</span></h1>
+            <p class="lead">Solu&ccedil;&atilde;o propriet&aacute;ria desenvolvida sobre a infraestrutura <strong>Blip</strong> &mdash; BSP oficial homologado pela Meta &mdash; cobrindo gest&atilde;o de atendimento humano, monitoramento de canais e gerenciamento de agente de IA.</p>
+
+            <div class="trust-badges">
+                <span class="trust-badge green">&#10003; Blip &middot; BSP oficial Meta</span>
+                <span class="trust-badge blue">&#10003; Maior BSP da Am&eacute;rica Latina</span>
+                <span class="trust-badge teal">&#10003; 0% risco de bloqueio</span>
+            </div>
+
+            <div class="meta-row">
+                <div class="meta-item"><div class="meta-label">Cliente</div><div class="meta-val">Opyt Net</div></div>
+                <div class="meta-item"><div class="meta-label">Desenvolvido por</div><div class="meta-val">Digitalbot</div></div>
+                <div class="meta-item"><div class="meta-label">Infraestrutura</div><div class="meta-val">Blip (BSP Meta)</div></div>
+                <div class="meta-item"><div class="meta-label">Canais ativos</div><div class="meta-val">20 n&uacute;meros WhatsApp</div></div>
+            </div>
+        </div>
+
+        <!-- ===== STEP 1: VALIDAÇÃO DE MERCADO ===== -->
+        <div class="section" id="step1">
+            <div class="step-indicator">
+                <div class="step-num">1</div>
+                <div class="step-text">Valida&ccedil;&atilde;o de mercado &middot; Por que Blip?</div>
+            </div>
+            <h2>Por que Blip?</h2>
+            <p class="lead">A Blip &eacute; a infraestrutura que garante estabilidade e conformidade para os 20 n&uacute;meros WhatsApp da Opyt Net.</p>
+
+            <div class="vs-card good" style="max-width: 100%; margin-bottom: 24px;">
+                <div class="vs-head">
+                    <div class="vs-icon good">&#10003;</div>
+                    <div class="vs-brand">Blip</div>
+                    <div class="vs-verdict good">Infraestrutura recomendada</div>
+                </div>
+                <div class="vs-stat good">BSP</div>
+                <div class="vs-stat-label">oficial WhatsApp Business Solution Provider homologado pela Meta</div>
+                <div class="vs-list">
+                    <div class="vs-item"><span class="vs-item-icon good">&#10003;</span> Parceira oficial da Meta (WhatsApp Business API)</div>
+                    <div class="vs-item"><span class="vs-item-icon good">&#10003;</span> Uma das maiores BSPs da Am&eacute;rica Latina</div>
+                    <div class="vs-item"><span class="vs-item-icon good">&#10003;</span> Atendentes ilimitados na integra&ccedil;&atilde;o oficial</div>
+                    <div class="vs-item"><span class="vs-item-icon good">&#10003;</span> Templates, opt-in e compliance regulat&oacute;rio garantidos</div>
+                    <div class="vs-item"><span class="vs-item-icon good">&#10003;</span> Grandes opera&ccedil;&otilde;es no Brasil (banking, sa&uacute;de, educa&ccedil;&atilde;o)</div>
+                    <div class="vs-item"><span class="vs-item-icon good">&#10003;</span> Zero risco de bloqueio de n&uacute;meros pela Meta</div>
+                </div>
+                <div class="vs-source">Fonte: <a href="https://www.blip.ai/en/whatsapp/" target="_blank">Blip &mdash; WhatsApp oficial</a> &middot; <a href="https://www.blip.ai/en/cases/" target="_blank">Cases Blip</a></div>
+            </div>
+
+            <div class="risk-alert">
+                <div class="risk-icon">!</div>
+                <div>
+                    <div class="risk-title">Multa de rescis&atilde;o contratual: R$ 250.000</div>
+                    <div class="risk-desc">O cancelamento do contrato com a Blip implica multa de <strong>R$ 250.000</strong>. O investimento nesta plataforma de gest&atilde;o (<strong>R$ 150.000</strong>) &eacute; <strong>40% menor</strong> que a multa &mdash; e resolve todos os gaps operacionais mantendo a infraestrutura intacta.</div>
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 20px 0;">
+                <div style="background: var(--danger-light); border: 2px solid #fca5a5; border-radius: var(--radius-sm); padding: 24px; text-align: center;">
+                    <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: var(--danger); margin-bottom: 4px;">Cancelar Blip</div>
+                    <div style="font-size: 32px; font-weight: 900; color: var(--danger);">R$ 250k</div>
+                    <div style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">Multa + perda da infraestrutura + risco de bloqueio</div>
+                </div>
+                <div style="background: #f0fdf4; border: 2px solid #86efac; border-radius: var(--radius-sm); padding: 24px; text-align: center;">
+                    <div style="font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.8px; color: #16a34a; margin-bottom: 4px;">Plataforma de gest&atilde;o</div>
+                    <div style="font-size: 32px; font-weight: 900; color: #16a34a;">R$ 150k</div>
+                    <div style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">Todos os m&oacute;dulos + mant&eacute;m Blip + 0% risco</div>
+                </div>
+            </div>
+
+            <div class="callout blue">
+                <strong>O que falta?</strong>
+                A Blip garante estabilidade e conformidade. O que falta &eacute; uma camada de gest&atilde;o unificada para os 20 canais. Esta proposta entrega exatamente isso &mdash; por 40% menos que o custo de sair.
+            </div>
+
+            <div class="next-step-wrap">
+                <div class="next-step-hint">Entendeu o contexto? Veja os m&oacute;dulos da plataforma.</div>
+                <button class="next-step-btn" onclick="revealStep('step2')">Ver M&oacute;dulos da Plataforma <span>&#8595;</span></button>
+            </div>
+        </div>
+
+        <!-- ===== STEP 2: MÓDULOS CORE ===== -->
+        <div class="section step-hidden" id="step2" style="display:none">
+            <div class="step-indicator">
+                <div class="step-num">2</div>
+                <div class="step-text">Escopo da plataforma &middot; 4 m&oacute;dulos</div>
+            </div>
+            <h2>Monte sua solu&ccedil;&atilde;o</h2>
+            <p class="lead">Painel de Monitoramento e Gest&atilde;o Humana s&atilde;o obrigat&oacute;rios (core). Os demais s&atilde;o opcionais. Clique para adicionar ou remover do or&ccedil;amento.</p>
+
+            <!-- MÓDULO 1: PAINEL -->
+            <div class="select-card core-card" data-id="painel" style="max-width: 100%; margin-bottom: 20px;">
+                <div class="rec-badge">OBRIGAT&Oacute;RIO</div>
+                <div class="check-indicator"></div>
+                <div class="icon-wrap" style="background: #dbeafe;">&#128202;</div>
+                <h3>Painel Central de Monitoramento</h3>
+                <p class="desc">Vis&atilde;o unificada dos 20 n&uacute;meros em tempo real. Replica e expande a funcionalidade mais cr&iacute;tica da Matrix.</p>
+
+                <div class="price-block" style="background: #dbeafe;">
+                    <div class="price-label">Investimento</div>
+                    <div class="price-val" style="color: #1e40af;">Incluso nos R$ 150.000</div>
+                </div>
+
+                <div class="detail-row"><span class="dot b"></span> Dashboard unificado com todos os 20 canais</div>
+                <div class="detail-row"><span class="dot b"></span> Visibilidade de etapa da jornada por usu&aacute;rio</div>
+                <div class="detail-row"><span class="dot b"></span> Identifica&ccedil;&atilde;o de gargalos e impedimentos</div>
+                <div class="detail-row"><span class="dot b"></span> Indicadores em tempo real: fila, tempo m&eacute;dio, SLA</div>
+                <div class="detail-row"><span class="dot b"></span> Filtros por n&uacute;mero, status, fila, operador</div>
+                <div class="detail-row"><span class="dot b"></span> Alertas configur&aacute;veis por limiar</div>
+            </div>
+
+            <!-- MÓDULO 2: GESTÃO HUMANA -->
+            <div class="select-card core-card" data-id="gestao_humana" style="max-width: 100%; margin-bottom: 20px;">
+                <div class="rec-badge">OBRIGAT&Oacute;RIO</div>
+                <div class="check-indicator"></div>
+                <div class="icon-wrap" style="background: var(--secondary-light);">&#128101;</div>
+                <h3>Gest&atilde;o de Atendimento Humano</h3>
+                <p class="desc">Inbox unificado, transfer&ecirc;ncias, envio de arquivos, gest&atilde;o de operadores e integra&ccedil;&atilde;o com ERP/CRM.</p>
+
+                <div class="price-block" style="background: #dbeafe;">
+                    <div class="price-label">Investimento</div>
+                    <div class="price-val" style="color: #1e40af;">Incluso nos R$ 150.000</div>
+                </div>
+
+                <div class="detail-row"><span class="dot t"></span> Acionamento imediato de atendimento pelo supervisor</div>
+                <div class="detail-row"><span class="dot t"></span> Transfer&ecirc;ncia entre operadores e filas</div>
+                <div class="detail-row"><span class="dot t"></span> Inbox com hist&oacute;rico completo</div>
+                <div class="detail-row"><span class="dot t"></span> Envio/recebimento de arquivos (imagens, PDFs)</div>
+                <div class="detail-row"><span class="dot t"></span> Gest&atilde;o de operadores: cadastro, permiss&otilde;es, filas</div>
+                <div class="detail-row"><span class="dot t"></span> Notas internas por conversa</div>
+                <div class="detail-row"><span class="dot t"></span> Integra&ccedil;&atilde;o com ERP/CRM via API</div>
+                <div class="detail-row"><span class="dot t"></span> Consulta de dados do cliente durante atendimento</div>
+            </div>
+
+            <div class="callout teal">
+                <strong>Integra&ccedil;&atilde;o ERP</strong>
+                A integra&ccedil;&atilde;o com o ERP/CRM requer mapeamento das APIs dispon&iacute;veis na Opyt Net. Inclu&iacute;do no discovery da Fase 1.
+            </div>
+
+            <div class="next-step-wrap">
+                <div class="next-step-hint">M&oacute;dulos core definidos. Veja os opcionais.</div>
+                <button class="next-step-btn" onclick="revealStep('step3')">Ver M&oacute;dulos Opcionais <span>&#8595;</span></button>
+            </div>
+        </div>
+
+        <!-- ===== STEP 3: MÓDULOS OPCIONAIS ===== -->
+        <div class="section step-hidden" id="step3" style="display:none">
+            <div class="step-indicator">
+                <div class="step-num">3</div>
+                <div class="step-text">M&oacute;dulos opcionais &middot; selecione o que quiser</div>
+            </div>
+            <h2>Potencialize sua opera&ccedil;&atilde;o</h2>
+            <p class="lead">M&oacute;dulos independentes que agregam valor. Podem ser contratados agora ou no futuro. Clique para incluir no or&ccedil;amento.</p>
+
+            <div class="select-grid">
+                <!-- GESTÃO DE IA -->
+                <div class="select-card selected" data-id="gestao_ia" onclick="toggleAddon(this)">
+                    <div class="rec-badge" style="background: var(--accent);">RECOMENDADO</div>
+                    <div class="check-indicator"></div>
+                    <div class="icon-wrap" style="background: #fff7ed;">&#129302;</div>
+                    <h3>Gest&atilde;o do Agente de IA</h3>
+                    <p class="desc">Monitoramento, feedback estruturado e controle do bot. Vai al&eacute;m do que a Matrix oferecia.</p>
+
+                    <div class="price-block">
+                        <div class="price-label">Setup</div>
+                        <div class="price-val">Incluso nos R$ 150.000</div>
+                    </div>
+
+                    <div class="detail-row"><span class="dot g"></span> Dashboard de performance: resolu&ccedil;&atilde;o aut&ocirc;noma, handoffs</div>
+                    <div class="detail-row"><span class="dot g"></span> Feedback por conversa: thumbs up/down + corre&ccedil;&atilde;o</div>
+                    <div class="detail-row"><span class="dot g"></span> Fila de revis&atilde;o humana</div>
+                    <div class="detail-row"><span class="dot g"></span> Controle de handoff IA &rarr; humano</div>
+                    <div class="detail-row"><span class="dot g"></span> M&eacute;tricas: NPS, CSAT, sentimento</div>
+                    <div class="detail-row"><span class="dot g"></span> Logs de fallback e timeout</div>
+                </div>
+
+                <!-- ANALYTICS -->
+                <div class="select-card selected" data-id="analytics" onclick="toggleAddon(this)">
+                    <div class="opt-badge">OPCIONAL</div>
+                    <div class="check-indicator"></div>
+                    <div class="icon-wrap" style="background: #f3e8ff;">&#128200;</div>
+                    <h3>Analytics e Relat&oacute;rios</h3>
+                    <p class="desc">Vis&atilde;o consolidada de dados operacionais. Dashboard executivo com KPIs gerenciais.</p>
+
+                    <div class="price-block">
+                        <div class="price-label">Setup</div>
+                        <div class="price-val">Incluso nos R$ 150.000</div>
+                    </div>
+
+                    <div class="detail-row"><span class="dot b"></span> Volume por canal, fila e per&iacute;odo</div>
+                    <div class="detail-row"><span class="dot b"></span> Performance de operadores (TMA, resolu&ccedil;&otilde;es)</div>
+                    <div class="detail-row"><span class="dot b"></span> Comparativo IA vs. humano</div>
+                    <div class="detail-row"><span class="dot b"></span> Exporta&ccedil;&atilde;o CSV e PDF</div>
+                    <div class="detail-row"><span class="dot b"></span> Trilha de auditoria</div>
+                </div>
+            </div>
+
+            <div class="callout orange">
+                <strong>Contrata&ccedil;&atilde;o flex&iacute;vel</strong>
+                Todos os opcionais podem ser contratados separadamente, em qualquer momento, sem impacto nos m&oacute;dulos core.
+            </div>
+
+            <div class="next-step-wrap">
+                <div class="next-step-hint">Sele&ccedil;&atilde;o feita. Veja o plano de entrega e investimento.</div>
+                <button class="next-step-btn" onclick="revealStep('step4')">Ver Plano de Entrega <span>&#8595;</span></button>
+            </div>
+        </div>
+
+        <!-- ===== STEP 4: FASES + INVESTIMENTO ===== -->
+        <div class="section step-hidden" id="step4" style="display:none">
+            <div class="step-indicator">
+                <div class="step-num">4</div>
+                <div class="step-text">Plano de entrega &middot; 3 fases &middot; 16 semanas</div>
+            </div>
+            <h2>Da proposta ao go-live</h2>
+            <p class="lead">Entrega faseada com valor imediato. A Fase 1 entra em produ&ccedil;&atilde;o na semana 6.</p>
+
+            <div class="select-grid three">
+                <div class="card">
+                    <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--primary); margin-bottom: 8px;">Fase 1 &middot; Semanas 1&ndash;6</div>
+                    <h3>Funda&ccedil;&atilde;o e Gest&atilde;o Humana</h3>
+                    <ul class="items">
+                        <li class="done">Discovery e mapeamento APIs Blip</li>
+                        <li class="done">Painel de Monitoramento (20 canais)</li>
+                        <li class="done">Gest&atilde;o de fila e jornada</li>
+                        <li class="done">Inbox e transfer&ecirc;ncias</li>
+                        <li class="done">Envio de arquivos</li>
+                        <li class="done">Gest&atilde;o de operadores</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--secondary); margin-bottom: 8px;">Fase 2 &middot; Semanas 7&ndash;12</div>
+                    <h3>Integra&ccedil;&atilde;o ERP e IA</h3>
+                    <ul class="items">
+                        <li>Integra&ccedil;&atilde;o ERP/CRM</li>
+                        <li>Consulta de dados em atendimento</li>
+                        <li>Dashboard do agente de IA</li>
+                        <li>Feedback e revis&atilde;o</li>
+                        <li>Controle de handoff</li>
+                        <li>Logs de fallback</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <div style="font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--accent); margin-bottom: 8px;">Fase 3 &middot; Semanas 13&ndash;16</div>
+                    <h3>Analytics e Go-Live</h3>
+                    <ul class="items">
+                        <li>Relat&oacute;rios e dashboard executivo</li>
+                        <li>Exporta&ccedil;&atilde;o CSV/PDF</li>
+                        <li>Refinamentos com feedback</li>
+                        <li>Testes de carga</li>
+                        <li>Treinamento do time</li>
+                        <li>Go-live com suporte (2 sem)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="callout green">
+                <strong>Prazo total: 16 semanas (~4 meses)</strong>
+                A Fase 1 pode entrar em produ&ccedil;&atilde;o a partir da semana 6, reduzindo o gap operacional antecipadamente.
+            </div>
+
+            <!-- TERMOS -->
+            <span class="section-label teal" style="margin-top: 40px;">Condi&ccedil;&otilde;es</span>
+            <h2 style="margin-bottom: 16px;">Prazos e pagamento</h2>
+
+            <div class="terms-grid" style="grid-template-columns: repeat(3, 1fr);">
+                <div class="term-card">
+                    <div class="ic">&#128176;</div>
+                    <div class="t-label">Pagamento setup</div>
+                    <div class="t-val">2&ndash;3 parcelas</div>
+                    <div class="t-note">Conforme fases de entrega</div>
+                </div>
+                <div class="term-card">
+                    <div class="ic">&#128197;</div>
+                    <div class="t-label">Manuten&ccedil;&atilde;o</div>
+                    <div class="t-val">Mensal</div>
+                    <div class="t-note">A partir do go-live &middot; M&iacute;nimo 12 meses</div>
+                </div>
+                <div class="term-card">
+                    <div class="ic">&#128737;&#65039;</div>
+                    <div class="t-label">SLA cr&iacute;tico</div>
+                    <div class="t-val">4 horas</div>
+                    <div class="t-note">99,5% disponibilidade mensal</div>
+                </div>
+            </div>
+
+            <!-- ESCOPO -->
+            <span class="section-label green" style="margin-top: 32px;">Escopo</span>
+            <h2 style="margin-bottom: 16px;">O que est&aacute; incluso</h2>
+
+            <div class="card" style="max-width: 100%;">
+                <h3>Nesta proposta</h3>
+                <ul class="items">
+                    <li class="done">4 m&oacute;dulos completos (core + opcionais selecionados)</li>
+                    <li class="done">Integra&ccedil;&atilde;o com Blip (APIs oficiais)</li>
+                    <li class="done">Integra&ccedil;&atilde;o com ERP/CRM Opyt Net</li>
+                    <li class="done">Treinamento do time de atendimento</li>
+                    <li class="done">Go-live com suporte dedicado (2 semanas)</li>
+                    <li class="done">Suporte p&oacute;s go-live com SLA definido</li>
+                    <li class="done">Monitoramento proativo das integra&ccedil;&otilde;es Blip</li>
+                    <li class="done">Reuni&atilde;o de alinhamento mensal</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- ===== PRÓXIMOS PASSOS ===== -->
+        <hr class="sep">
+
+        <div class="cta">
+            <h2>Pr&oacute;ximos passos</h2>
+            <p class="lead">Da proposta ao go-live.</p>
+
+            <div class="cta-steps">
+                <div class="cta-step">
+                    <div class="n">1</div>
+                    <div class="lbl">Aceite da proposta e defini&ccedil;&atilde;o de m&oacute;dulos</div>
+                </div>
+                <div class="cta-step">
+                    <div class="n">2</div>
+                    <div class="lbl">Discovery t&eacute;cnico (1 semana)</div>
+                </div>
+                <div class="cta-step">
+                    <div class="n">3</div>
+                    <div class="lbl">Desenvolvimento (16 semanas)</div>
+                </div>
+                <div class="cta-step">
+                    <div class="n">4</div>
+                    <div class="lbl">Go-live com suporte</div>
+                </div>
+            </div>
+        </div>
+
+        <hr class="sep">
+
+        <div class="footer">
+            <p><strong>Digitalbot</strong> &times; <strong>Opyt Net</strong> &middot; Plataforma de Gest&atilde;o de Atendimento</p>
+            <p class="small">Documento confidencial &bull; Proposta comercial &bull; Abril 2026 &bull; Valores, prazos e funcionalidades sujeitos a valida&ccedil;&atilde;o no discovery t&eacute;cnico.</p>
+        </div>
+    </div>
+
+    <!-- ===== FLOATING SUMMARY BAR ===== -->
+    <div class="floating-summary collapsed" id="floatingSummary">
+        <div class="floating-summary-toggle" onclick="toggleSummary()">
+            <div class="toggle-left">
+                <span class="total-label" id="totalLabel">Investimento total</span>
+                <span class="total-val" id="toggleTotal">R$ 150.000</span>
+            </div>
+            <span class="toggle-arrow">&#9650;</span>
+        </div>
+        <div class="floating-summary-body">
+            <div class="summary-items" id="summaryItems"></div>
+        </div>
+    </div>
+
+    <!-- ===== PASSWORD GATE ===== -->
+    <div id="password-gate">
+        <div class="gate-box">
+            <div class="gate-logo" style="font-size: 28px; font-weight: 900; color: var(--primary);">Digitalbot</div>
+            <h2>Acesso restrito</h2>
+            <p>Insira a senha para visualizar a proposta</p>
+            <input type="password" id="gate-password" placeholder="Senha" autofocus>
+            <button id="gate-btn">Acessar</button>
+            <div class="gate-error" id="gate-error">Senha incorreta</div>
+        </div>
+    </div>
+
+    <script>
+        // ===== PASSWORD GATE =====
+        (function() {
+            var gate = document.getElementById('password-gate');
+            var container = document.getElementById('mainContainer');
+            var summary = document.getElementById('floatingSummary');
+            var input = document.getElementById('gate-password');
+            var btn = document.getElementById('gate-btn');
+            var err = document.getElementById('gate-error');
+            // Senha desativada — acesso direto
+            gate.classList.add('hidden');
+        })();
+
+        // ===== ADDONS STATE =====
+        var addons = new Set(['gestao_ia', 'analytics']);
+
+        var labels = {
+            painel: 'Painel Central de Monitoramento',
+            gestao_humana: 'Gestão de Atendimento Humano',
+            gestao_ia: 'Gestão do Agente de IA',
+            analytics: 'Analytics e Relatórios'
+        };
+
+        function toggleAddon(el) {
+            var id = el.dataset.id;
+            if (addons.has(id)) {
+                addons.delete(id);
+                el.classList.remove('selected');
+            } else {
+                addons.add(id);
+                el.classList.add('selected', 'just-selected');
+                setTimeout(function() { el.classList.remove('just-selected'); }, 400);
+            }
+            updateSummary();
+        }
+
+        function updateSummary() {
+            var items = document.getElementById('summaryItems');
+            var html = '';
+
+            html += '<div class="summary-group">';
+            html += '<div class="summary-group-header">Módulos Core (obrigatórios)</div>';
+            html += '<div class="summary-line"><span class="s-label">Painel Central de Monitoramento</span><span class="s-val" style="font-size:11px;background:rgba(34,197,94,0.2);color:#bbf7d0;padding:2px 8px;border-radius:100px;">✓ Incluso</span></div>';
+            html += '<div class="summary-line"><span class="s-label">Gestão de Atendimento Humano</span><span class="s-val" style="font-size:11px;background:rgba(34,197,94,0.2);color:#bbf7d0;padding:2px 8px;border-radius:100px;">✓ Incluso</span></div>';
+            html += '</div>';
+
+            var optHtml = '';
+            ['gestao_ia', 'analytics'].forEach(function(id) {
+                if (addons.has(id)) {
+                    optHtml += '<div class="summary-line"><span class="s-label">' + labels[id] + '</span><span class="s-val">A definir</span></div>';
+                }
+            });
+
+            if (optHtml) {
+                html += '<div class="summary-group"><div class="summary-group-header">Módulos Opcionais</div>' + optHtml + '</div>';
+            }
+
+            html += '<div class="summary-total-line"><span class="s-label">Investimento total (todos os módulos)</span><span class="s-val">R$ 150.000</span></div>';
+
+            items.innerHTML = html;
+            document.getElementById('toggleTotal').textContent = 'R$ 150.000';
+        }
+
+        // ===== SUMMARY TOGGLE =====
+        var summaryExpanded = false;
+        function toggleSummary() {
+            summaryExpanded = !summaryExpanded;
+            document.getElementById('floatingSummary').classList.toggle('collapsed', !summaryExpanded);
+        }
+
+        // ===== PROGRESSIVE REVEAL =====
+        var revealed = {};
+
+        function revealStep(stepId) {
+            if (revealed[stepId]) return;
+            revealed[stepId] = true;
+
+            var el = document.getElementById(stepId);
+            if (!el) return;
+
+            el.style.display = '';
+            el.classList.remove('step-hidden');
+            el.classList.add('step-revealing');
+
+            setTimeout(function() {
+                el.classList.remove('step-revealing');
+                el.classList.add('step-visible');
+            }, 50);
+
+            setTimeout(function() {
+                el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }, 300);
+        }
+
+        // Auto-reveal on scroll
+        (function() {
+            var buttons = document.querySelectorAll('.next-step-btn');
+            var observed = {};
+
+            function checkScroll() {
+                buttons.forEach(function(btn) {
+                    var onclick = btn.getAttribute('onclick');
+                    if (!onclick) return;
+                    var match = onclick.match(/revealStep\('(\w+)'\)/);
+                    if (!match || observed[match[1]]) return;
+
+                    var rect = btn.getBoundingClientRect();
+                    if (rect.width === 0 && rect.height === 0) return;
+                    if (rect.top < 100 && rect.top > -200) {
+                        observed[match[1]] = true;
+                        revealStep(match[1]);
+                    }
+                });
+            }
+
+            var ticking = false;
+            window.addEventListener('scroll', function() {
+                if (!ticking) {
+                    requestAnimationFrame(function() { checkScroll(); ticking = false; });
+                    ticking = true;
+                }
+            }, { passive: true });
+        })();
+
+        // Init
+        updateSummary();
+    </script>
+
+</body>
+</html>
